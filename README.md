@@ -13,7 +13,6 @@ Single-page **`index.html`** app (register/login, game vs computer, profile, his
 | Approach notes | `NOTES.md` |
 | Original task brief | `INSTRUCTIONS.md` |
 
-CI runs the suite on push/PR to `main` or `master` (see `.github/workflows/playwright.yml`).
 
 ## Requirements
 
