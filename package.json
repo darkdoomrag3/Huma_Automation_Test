@@ -1,0 +1,15 @@
+{
+  "name": "tic-tac-toe-e2e",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "serve:app": "npx --yes serve . -l 4173"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^22.10.0",
+    "http-server": "^14.1.1",
+    "typescript": "^5.7.2"
+  }
+}
